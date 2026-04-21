@@ -1,7 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  transpilePackages: ["@mediapipe/hands", "@mediapipe/camera_utils"],
+  turbopack: {
+    root: __dirname,
+  },
 };
 
 export default nextConfig;
